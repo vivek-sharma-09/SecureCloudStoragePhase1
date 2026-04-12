@@ -13,6 +13,14 @@ target/
 .springBeans
 .sts4-cache
 
+
+*.properties
+*.yml
+*.yaml
+.env
+.env.*
+
+
 ### IntelliJ IDEA ###
 .idea
 *.iws
